@@ -324,7 +324,7 @@ designed for different business stakeholders.
 
 ### 01 — Executive Overview
 
-![Executive Overview](assets/dashboards/01-executive-overview.png)
+![Executive Overview](Dashboard/01-executive-overview.png)
 
 Provides a consolidated overview of overall business performance.
 
@@ -352,7 +352,7 @@ and identify major revenue drivers.
 
 ### 02 — Sales & Revenue Analysis
 
-![Sales and Revenue](assets/dashboards/02-sales-revenue.png)
+![Sales and Revenue](Dashboard/02-sales-revenue.png)
 
 Analyzes sales performance across different time periods,
 markets and sales channels.
@@ -382,7 +382,7 @@ of seasonal purchasing patterns.
 
 ### 03 — Product & Profitability Analysis
 
-![Product Profitability](assets/dashboards/03-product-profitability.png)
+![Product Profitability](Dashboard/03-product-profitability.png)
 
 Evaluates product performance, category profitability and
 brand-level revenue contribution.
@@ -411,7 +411,7 @@ evaluate product portfolios and support pricing decisions.
 
 ### 04 — Customer Intelligence
 
-![Customer Intelligence](assets/dashboards/04-customer-intelligence.png)
+![Customer Intelligence](Dashboard/04-customer-intelligence.png)
 
 Analyzes customer demographics, purchasing behavior and
 repeat purchasing patterns.
@@ -441,7 +441,7 @@ and customer engagement strategies.
 
 ### 05 — Store & Channel Performance
 
-![Store Performance](assets/dashboards/05-store-channel.png)
+![Store Performance](Dashboard/05-store-channel.png)
 
 Evaluates the performance of physical stores and
 online sales channels.
@@ -471,7 +471,7 @@ and store space productivity analysis.
 
 ### 06 — Delivery & Operational Insights
 
-![Delivery Operations](assets/dashboards/06-delivery-operations.png)
+![Delivery Operations](Dashboard/06-delivery-operations.png)
 
 Analyzes online order delivery duration and
 operational data completeness.
