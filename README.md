@@ -628,7 +628,7 @@ The project follows a structured business analytics workflow.
 - Dashboard design and reporting scope.
 - Business assumptions and limitations.
 
-[View Business Requirements Document](Docs/Sales_Performance_Revenue_BRD.docx)
+[View Business Requirements Document](Docs/Sales_Performance_Revenue_Analytics_BRD.docx)
 
 ---
 
