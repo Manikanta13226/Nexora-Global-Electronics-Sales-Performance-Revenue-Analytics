@@ -628,7 +628,7 @@ The project follows a structured business analytics workflow.
 - Dashboard design and reporting scope.
 - Business assumptions and limitations.
 
-[View Business Requirements Document](docs/Business_Requirements_Document.pdf)
+[View Business Requirements Document](Docs/Sales_Performance_Revenue_Business_Requirements_Document.pdf)
 
 ---
 
